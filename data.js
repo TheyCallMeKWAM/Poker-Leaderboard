@@ -458,6 +458,17 @@ window.POKER_DATA = {
                 { name: "Michael", result: -205 },
             ]
         },
+        {
+            date: "2026-11-26",
+            results: [
+                { name: "Daniel", result: 80 },
+                { name: "Warren", result: 65 },
+                { name: "Evan", result: 45 },
+                { name: "Jeremy", result: 10 },
+                { name: "Michael", result: -20 },
+                { name: "William", result: -180 },
+            ]
+        },
     ],
     "2025": [
         {
