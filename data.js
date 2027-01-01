@@ -1,4 +1,17 @@
 window.POKER_DATA = {
+    "2027": [
+        {
+            date: "2027-01-01",
+            results: [
+                { name: "William", result: 121.80 },
+                { name: "Michael", result: 25 },
+                { name: "Matthew", result: 25 },
+                { name: "Colton", result: -20 },
+                { name: "Evan", result: -56.80 },
+                { name: "Kathy", result: -95 },
+            ]
+        },
+    ],
     "2026": [
         {
             date: "2026-01-01",
