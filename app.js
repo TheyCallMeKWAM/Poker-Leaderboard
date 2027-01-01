@@ -264,7 +264,7 @@
                 icon: "🔥",
                 title: "Hot right now",
                 value: hotHand ? `${formatCurrency(hotHand.total)} · ${hotHand.name}` : "N/A",
-                detail: hotHand ? `Last ${hotHand.nights} nights · ${hotHand.range}` : "",
+                detail: hotHand ? `${hotHand.nights === 1 ? "Last 1 night" : `Last ${hotHand.nights} nights`} · ${hotHand.range}` : "",
                 featured: true
             },
             {
@@ -288,13 +288,13 @@
             {
                 icon: "📈",
                 title: "Longest win streak",
-                value: streaks.win.length > 0 ? `${streaks.win.length} sessions · ${streaks.win.name}` : "N/A",
+                value: streaks.win.length > 0 ? `${streaks.win.length} ${streaks.win.length === 1 ? "session" : "sessions"} · ${streaks.win.name}` : "N/A",
                 detail: streaks.win.range
             },
             {
                 icon: "🥶",
                 title: "Longest loss streak",
-                value: streaks.loss.length > 0 ? `${streaks.loss.length} sessions · ${streaks.loss.name}` : "N/A",
+                value: streaks.loss.length > 0 ? `${streaks.loss.length} ${streaks.loss.length === 1 ? "session" : "sessions"} · ${streaks.loss.name}` : "N/A",
                 detail: streaks.loss.range
             },
             {
